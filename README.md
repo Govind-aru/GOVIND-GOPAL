@@ -14,7 +14,7 @@ I'm a cyber security graduate with a growing focus on Linux, Python, cloud (AWS 
 🌱 Learning more about cloud security and infrastructure automation
 💻 Comfortable with Linux systems administration and Python scripting
 🎓 My MSc capstone project: a CIS/NIST-aligned Linux security hardening script generator (Python + Jinja2)
-📫 Reach me at: govindkerala2018@gmail.com
+
 
 
 
