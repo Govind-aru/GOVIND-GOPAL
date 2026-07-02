@@ -1,7 +1,7 @@
 Hi, I'm Govind Gopal 👋
 
 🎓 MSc in Cyber Security, Anglia Ruskin University
-🎓 BCA in Data Science, Amrita Vishwa Vidyapeetham, Karunagapally, Kerala, India
+🎓 BCA in Data Science, Amrita Vishwa Vidyapeetham, Kerala, India
 📍 Based in Cambridge, United Kingdom | 🏡 From Kollam, Kerala, India
 
 I'm a cyber security graduate with a growing focus on Linux, Python, cloud (AWS EC2), and IoT security. I enjoy building tools that turn security best practices into practical, automated solutions.
