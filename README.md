@@ -10,10 +10,10 @@ I'm a cyber security graduate with a growing focus on Linux, Python, cloud (AWS 
 🛡️ About Me
 
 
-🔭 Currently exploring IoT security and AWS EC2 environments
-🌱 Learning more about cloud security and infrastructure automation
-💻 Comfortable with Linux systems administration and Python scripting
-🎓 My MSc capstone project: a CIS/NIST-aligned Linux security hardening script generator (Python + Jinja2)
+Currently exploring IoT security and AWS EC2 environments
+Learning more about cloud security and infrastructure automation
+Comfortable with Linux systems administration and Python scripting
+My MSc capstone project: a CIS/NIST-aligned Linux security hardening script generator (Python + Jinja2)
 
 
 
