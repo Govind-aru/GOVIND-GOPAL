@@ -2,7 +2,7 @@ Hi, I'm Govind Gopal 👋
 
 🎓 MSc in Cyber Security, Anglia Ruskin University
 🎓 BCA in Data Science, Amrita Vishwa Vidyapeetham, Kerala, India
-📍 Based in Cambridge, United Kingdom | 🏡 From Kollam, Kerala, India
+📍 Based in Cambridge, United Kingdom | From Kollam, Kerala, India
 
 I'm a cyber security graduate with a growing focus on Linux, Python, cloud (AWS EC2), and IoT security. I enjoy building tools that turn security best practices into practical, automated solutions.
 
@@ -17,8 +17,7 @@ I'm a cyber security graduate with a growing focus on Linux, Python, cloud (AWS 
 
 
 
-
-🚀 Featured Projects
+Featured Projects
 
 Security Hardening Script Generator
 
@@ -33,7 +32,7 @@ A computer vision system that detects signs of driver drowsiness (eye closure, y
 Tech stack: Python · YOLOv5 · OpenCV · Machine Learning
 
 
-🧰 Tech & Tools
+Tech & Tools
 
 Python Linux AWS EC2 Bash Jinja2 YAML Git
 
@@ -48,13 +47,13 @@ Security Automation
 
 
 
-🎮 Beyond the Terminal
+Beyond the Terminal
 
 When I'm not working on security tooling, you'll find me:
 
 📱 Exploring new tech products, gadgets & phones · 🎮 Gaming · 🚴 Cycling · 📚 Reading · 🎬 Movies & Anime · ⚽ Football · 🏏 Cricket
 
 
-📫 Get in Touch
+Get in Touch
 
 📧 govindkerala2018@gmail.com
